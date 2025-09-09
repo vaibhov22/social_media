@@ -20,7 +20,7 @@ export default function Upload() {
       if (file.type === 'application/pdf' || file.name.toLowerCase().endsWith('.pdf')) {
         const form = new FormData();
         form.append('file', file);
-        const res = await fetch('http://localhost:5000/extract', {
+        const res = await fetch('https://socialmediaanalyzer-s5w4.onrender.com/extract', {
           method: 'POST',
           body: form
         });
